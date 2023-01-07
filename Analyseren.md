@@ -20,4 +20,4 @@ In deze sprint ben ik aan de slag gegaan met de volgende user story:
 > "Als gebruiker wil ik een soort interactieve checklist kunnen bijhouden over de wettelijke toegankelijkheidsrichtlijnen voor mijn eigen website."
 
 <br>
-Voor deze sprint heb ik als doel om helemaal opnieuw te beginnen met mijn website. Ik wil graag alle technieken op goede wijze uitvoeren en een mobile first website bouwen.
+Voor deze sprint hebben wij als opdracht om een living styleguide te maken, gebaseerd op de bestaande huisstijl van Vervoerregio Amsterdam. In deze opdracht ga ik dan ook proberen om de huistijl zo goed mogelijk toe te passen.
