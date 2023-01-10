@@ -1,4 +1,4 @@
-Huidig project In deze wiki wordt het werkproces beschreven van het vervolg op The-Client-Case uit sprint-02.
+In deze wiki wordt het werkproces beschreven van het vervolg op all-human-accessible-website uit sprint-03.
 
 In deze kleine inhoudsopgave zijn de fases van de dev-lifecycle te vinden. Deze zijn en worden doorlopen tijdens het werken aan het huidige en volgende project(en).
 
